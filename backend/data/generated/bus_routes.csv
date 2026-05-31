@@ -1,0 +1,6 @@
+bus_route_id,source,target,travel_minutes,capacity,frequency_minutes
+B1,Mysuru,Mangaluru,283,40,20
+B2,Hubballi,Shivamogga,309,50,20
+B3,Kalaburagi,Belagavi,177,40,45
+B4,Kolar,Tumakuru,146,60,45
+B5,Chikkaballapur,Bengaluru,348,60,20

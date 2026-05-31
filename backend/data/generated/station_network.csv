@@ -1,0 +1,16 @@
+district,latitude,longitude,station_type
+Bengaluru,12.9716,77.5946,major
+Mysuru,12.2958,76.6394,major
+Tumakuru,13.3409,77.101,connector
+Kolar,13.1377,78.1299,connector
+Chikkaballapur,13.4356,77.7315,connector
+Hassan,13.0072,76.0963,connector
+Mandya,12.5218,76.8951,connector
+Davanagere,14.4663,75.9238,connector
+Chitradurga,14.2306,76.398,connector
+Shivamogga,13.9299,75.5681,connector
+Hubballi,15.3647,75.124,major
+Belagavi,15.8497,74.4977,connector
+Ballari,15.1394,76.9214,connector
+Kalaburagi,17.3297,76.8343,connector
+Mangaluru,12.9141,74.856,major

@@ -1,0 +1,4 @@
+event_id,route_id,station,delay_reason,description,severity,expected_clearance,maintenance_zone
+E001,R1,Tumakuru,track repair,Track maintenance crew is repairing a damaged section near the outgoing line from Tumakuru.,high,11:55 AM,Tumakuru outer section
+E002,R3,Hassan,signal congestion,Multiple arrivals are waiting for platform clearance causing signal hold.,medium,10:40 AM,Hassan junction
+E003,R2,Mandya,crowd control,Heavy platform crowd required regulated boarding and slowed departure.,medium,09:25 AM,Mandya platform 2
